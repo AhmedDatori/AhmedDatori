@@ -28,4 +28,7 @@ Hides a TV-show comment only from people who haven't watched that episode yet. I
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-can-40b730290/)
+- Website: [ahmedcan.com](https://ahmedcan.com)
+- LinkedIn: [ahmed-can](https://www.linkedin.com/in/ahmed-can-40b730290/)
+- Work email: [ahmed@ahmed-eg.com](mailto:ahmed@ahmed-eg.com)
+- University email: [ahmed.can@bahcesehir.edu.tr](mailto:ahmed.can@bahcesehir.edu.tr)

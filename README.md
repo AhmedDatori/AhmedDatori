@@ -1,8 +1,8 @@
 # Hi, I'm Ahmed
 
-AI engineer from Istanbul, studying AI Engineering at **Bahçeşehir University**.
+AI engineer in Istanbul, studying AI Engineering at **Bahçeşehir University**.
 
-I like building deep learning projects from start to finish: getting the data, training the models, and then breaking them on purpose to see where they fail.
+I build deep learning projects from start to finish: getting the data, training the models, and then breaking them on purpose to see where they fail.
 
 ## Projects
 
